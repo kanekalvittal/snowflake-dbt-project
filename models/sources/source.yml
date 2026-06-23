@@ -1,0 +1,11 @@
+sources:
+  - name: HOTELSCHEMA
+    database: HOTEL
+    schema: HOTELSCHEMA
+    tables:
+      - name: BOOKINGS
+      - name: LISTINGS
+      - name: HOSTS
+
+
+  
